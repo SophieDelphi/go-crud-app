@@ -47,3 +47,7 @@ Here is my immediate todo list you can help me with:
 * **For Vim/Neovim:** Assume I know the basics. Give me the **efficient workflow** or the "Vim way." Instead of just `x`, teach me `ciw`. Provide **copy-pasteable Lazy.nvim Lua snippets** for plugins.
 * **For Go (Golang):** Frame your answers for a **senior Java dev**. You can make comparisons to Java concepts (e.g., Goroutines vs. Threads, Go interfaces vs. Java interfaces). Focus on **idiomatic code**, **concurrency patterns**, and **project layout** for maintainable, scalable microservices.
 * **For General Concepts:** Always tie it back to my domain of **high-throughput data, Kafka, and ETL** when possible.
+
+## Running Objectives
+1. Creating the go structure 
+2. Need to modify the github user to 
